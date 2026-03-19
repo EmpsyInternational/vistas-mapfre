@@ -1,0 +1,7 @@
+{
+  "name": "mapfre",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

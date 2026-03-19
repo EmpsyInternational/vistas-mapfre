@@ -1,0 +1,113 @@
+.login-page {
+  --background: linear-gradient(180deg, #ffffff 0%, #f8f8f8 100%);
+}
+
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  padding: 40px 24px 24px;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  margin-top: 12px;
+  margin-bottom: 32px;
+}
+
+.logo-text {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e60023;
+}
+
+.headline {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.headline-top {
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0;
+  font-weight: 900;
+}
+
+.headline-main {
+  font-size: 22px;
+  font-weight: 800;
+  color: #e60023;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.headline-sub {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666666;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-item {
+  --background: #f2f2f2;
+  --border-radius: 999px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  --min-height: 48px;
+  margin-inline: 0;
+}
+
+.input-item ion-icon {
+  color: #e60023;
+  font-size: 20px;
+}
+
+.input-item ion-input {
+  font-size: 14px;
+}
+
+.forgot-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: #e60023;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.login-button {
+  --background: #e60023;
+  --border-radius: 999px;
+  --box-shadow: 0 8px 16px rgba(230, 0, 35, 0.35);
+  margin-top: 8px;
+  height: 48px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
